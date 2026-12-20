@@ -30,18 +30,6 @@
 
 ###
 
-<h2 data-importer="text" align="left">📈 Atividade no GitHub</h2>
-
-###
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Souzaa094/Souzaa094/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Souzaa094/Souzaa094/pacman-output/galaga-contribution-graph.svg?game=galaga">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Souzaa094/Souzaa094/pacman-output/galaga-contribution-graph.svg?game=galaga">
-</picture>
-
-###
-
 <h2 data-importer="text" align="left">🌐 Redes sociais</h2>
 
 ###
@@ -52,10 +40,5 @@
   </a>
   <a href="souzaakaique.094@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <a href="www.linkedin.com/in/kaique-sousa-de-paula-221a7a36b" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
 
 ###
