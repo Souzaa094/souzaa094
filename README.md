@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">👋 Olá! Me chamo Kaique Sousa, tenho 19 anos e nasci em Cascais, Portugal. Moro no Brasil desde 2013 e atualmente curso Análise e Desenvolvimento de Sistemas na UniCesumar.</p>
+<p data-importer="text" align="left">👋 Olá! Me chamo Kaique Sousa, tenho 20 anos. Moro no Brasil e estou cursando Análise e Desenvolvimento de Sistemas na UniCesumar.</p>
 
 ###
 
